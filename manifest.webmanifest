@@ -1,0 +1,26 @@
+{
+  "name": "旅行足迹",
+  "short_name": "旅行足迹",
+  "description": "在地球上记录旅行，用照片、手帐和勋章收藏每一站。",
+  "lang": "zh-CN",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffdf6",
+  "theme_color": "#fffdf6",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
