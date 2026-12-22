@@ -1,0 +1,10 @@
+{
+  "format": "travel-sticker-library",
+  "version": 2,
+  "packs": [
+    {
+      "id": "yunnan-01",
+      "sha256": "de9a0caa29cf6bd3c4c8ff70dfa29772381d500be814d32263dd5c30b0bb5cf3"
+    }
+  ]
+}

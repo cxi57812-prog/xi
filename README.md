@@ -1,6 +1,16 @@
-# 旅行足迹 · 手机试用版
+# 旅行足迹 · V3.3 手机试用版
 
 打开站点即可试用，无需注册。支持地球足迹、照片、换装、评价、集章与手帐导出。新设备从空白旅册开始。
+
+## 地点贴纸
+
+打开「手帐 → 贴纸图鉴」，按全部年份的到访记录点亮城市贴纸。内置 95 款，首次联网可获取「彩云之南」9 款。轻点未点亮的剪影，可查看条件并填写真实到访记录。自制贴纸和纪念章单独收藏。重访同一地点只计一次。
+
+新地点没有专属插画时，应用会在设备本地根据地名、地区和主题绘制一枚纪念章。可在地点详情点「换贴纸」上传并裁切自己的图，或从图库选择。每个地点可保留一张自制图。自动匹配会在更新后使用新图，手动选择与自制贴纸保持不变。自制图会进入个人完整备份。导出手帐时需勾选「自制地点贴纸」才会加入自制图，成就分享卡不会加入自制图。
+
+地球会按年份和视角显示部分贴纸，点地点详情的「地球定位」可优先查看该地。若只显示光点，请在「图层」里打开「地点插画」。
+
+从 V3.1 或 V3.2 升级时，保持原地址不变，先下载个人备份，再更新站点文件。同设备原旅册会自动匹配新贴纸，无需重复导入。
 
 ## 手机打开
 
@@ -17,8 +27,10 @@
 
 ## 发布
 
-本项目已经构建好，直接使用静态文件。请把 index.html、manifest.webmanifest、sw.js、三张图标和本说明一起放在仓库根目录。启用 GitHub Pages 的分支发布，选择主分支与根目录。[GitHub Pages 设置](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+本项目已构建好。首次部署 V3.3 时，请把 index.html、manifest.webmanifest、sw.js、三张图标、本说明、stickers.json 和 stickers-yunnan-01.json 共九个文件放在仓库根目录。启用 GitHub Pages 的分支发布，选择主分支与根目录。[GitHub Pages 设置](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
-离线缓存仅保存站点文件。更新时请一起上传配套的 index.html 和 sw.js，再联网重开。建议保持仓库名称和访问路径不变。
+应用更新时请一起上传配套的 index.html 和 sw.js，再联网重开。图库无需重新部署应用。把新生成的 stickers-*.json 图包和更新后的 stickers.json 同时上传，保留所有原有图包。请勿更改已发布图包的内容或文件名。清单和图包属于公开素材，不应含有个人记录或私人照片。
+
+应用启动或恢复联网时会检查同站点的公开清单并增量下载贴纸，打开「贴纸图鉴」也可点「检查更新」。缓存可用时支持离线查看已下载图库。加载失败将保留可用版本，请联网重试。
 
 网站二维码在设备上生成。使用 QRCode for JavaScript（Kazuhiko Arase，来自 qrcode-terminal），许可说明随 index.html 提供。

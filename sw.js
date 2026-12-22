@@ -1,7 +1,7 @@
 'use strict';
 const scope=new URL(self.registration.scope);
 const prefix='travelfp:'+scope.pathname+':';
-const cacheName=prefix+'9899a8bdc38429';
+const cacheName=prefix+'cd7e8d8422b1a5';
 const shell=['index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'].map(name=>new URL(name,scope).href);
 self.addEventListener('install',event=>{
  event.waitUntil((async()=>{
